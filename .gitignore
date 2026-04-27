@@ -1,0 +1,23 @@
+# Virtual env
+voice_env/
+venv/
+
+# Secrets
+credentials.json
+service_account.json
+token.pickle
+
+# Large models
+*.onnx
+*.bin
+
+# Media outputs
+*.mp4
+*.wav
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Mac
+.DS_Store
